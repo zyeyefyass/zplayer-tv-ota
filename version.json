@@ -1,11 +1,11 @@
 {
-  "versionCode": 148,
+  "versionCode": 149,
   "versionName": "1.4.6",
   "minSupportedVersionCode": 130,
   "forceUpdate": false,
   "releaseDate": "2026-12-14",
-  "fileSizeBytes": 8557432,
-  "sha256": "e1c1dca170b8fef84606bd4b9cb14ba11df1812c7dd743fffeb664b7ba5980a1",
+  "fileSizeBytes": 8563648,
+  "sha256": "6b2cddd7ae76be5d6c08b376b998a227c183899b0e7bb046578a9bf9191e150b",
   "downloadUrl": "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
   "downloadUrls": [
     "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
@@ -14,5 +14,5 @@
     "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
     "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk"
   ],
-  "changelog": "1. 修复 32 位（armeabi-v7a）Android 9 低内存机顶盒冷启动闪退：恢复 32 位 4KB 页对齐与原生库解压兼容，异步化冷启动初始化并新增冷启动崩溃日志落盘；\n2. 优化高码率 4K 片源播放流畅度：缓冲保护引入已用字节占比与读取速度动态折算，中大内存设备提升分块缓存槽位，2.5GB 内存老电视合理控制缓冲上限以减少后台 GC；\n3. 修复网盘/局域网目录（含大卡网格）加载后丢失光标、按方向键选不了子目录及「排序」子菜单无法点亮的问题，补齐目录首项自动落焦、丢光标按键自愈与多行顶栏向下导航；\n4. 全面强化遥控器菜单与子菜单焦点边框、发光与选中态对比度，远距离观看与投影环境下更清晰醒目。"
+  "changelog": "1. 新增杜恩 / OPPO 同款「实时动态视频码率 (Mbps)」显示：1.25 秒滑动窗口精准统计解码器真实视频流码率（支持单文件、蓝光原盘与杜比视界），HUD 展开 1 秒刷新、隐藏零开销；\n2. 深度修复多段蓝光原盘与 DIY 音轨：根治无声片头致正片无音轨与 209MB LOS 暴涨、跨段 PTS 负偏死锁、DIY 音轨零点时间戳卡死、首次冷启动 ISO 同步字校准异常，并修复外挂字幕提前约 1 秒的时间轴基准错位；\n3. 根治高码率 4K60 / 240Mbps 假刹车微顿与缓冲死锁：满仓 72% 前置直通放行、MID/HIGH 分块缓存升至 4096KB、2.5GB 内存档 80MiB、<=1.8GB 低内存档 48MiB，高频请求日志限流，PCM 模式 AC-3 优先 FFmpeg 软解并清零 HTTP 响应体泄漏与杜比 P5 冗余重建；\n4. 包含 v1.4.6 全部基础修复：32 位 Android 9 机顶盒冷启动闪退、网盘大卡网格与排序子菜单遥控器焦点加固及高亮对比度优化。"
 }
