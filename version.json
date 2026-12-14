@@ -1,0 +1,16 @@
+{
+  "versionCode": 148,
+  "versionName": "1.4.6",
+  "minSupportedVersionCode": 130,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-14",
+  "fileSizeBytes": 8557432,
+  "sha256": "e1c1dca170b8fef84606bd4b9cb14ba11df1812c7dd743fffeb664b7ba5980a1",
+  "downloadUrl": "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
+  "downloadUrls": [
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
+    "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk"
+  ],
+  "changelog": "1. 修复 32 位（armeabi-v7a）Android 9 低内存机顶盒冷启动闪退：恢复 32 位 4KB 页对齐与原生库解压兼容，异步化冷启动初始化并新增冷启动崩溃日志落盘；\n2. 优化高码率 4K 片源播放流畅度：缓冲保护引入已用字节占比与读取速度动态折算，中大内存设备提升分块缓存槽位，2.5GB 内存老电视合理控制缓冲上限以减少后台 GC；\n3. 修复网盘/局域网目录（含大卡网格）加载后丢失光标、按方向键选不了子目录及「排序」子菜单无法点亮的问题，补齐目录首项自动落焦、丢光标按键自愈与多行顶栏向下导航；\n4. 全面强化遥控器菜单与子菜单焦点边框、发光与选中态对比度，远距离观看与投影环境下更清晰醒目。"
+}
