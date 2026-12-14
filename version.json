@@ -6,11 +6,11 @@
   "releaseDate": "2026-12-14",
   "fileSizeBytes": 8563648,
   "sha256": "6b2cddd7ae76be5d6c08b376b998a227c183899b0e7bb046578a9bf9191e150b",
-  "downloadUrl": "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
+  "downloadUrl": "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
   "downloadUrls": [
-    "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
-    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
-    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/Zplayer-TV-v1.4.6.apk",
+    "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
     "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
     "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk"
   ],
