@@ -1,18 +1,19 @@
 {
-    "versionCode":  150,
-    "versionName":  "1.4.7",
+    "versionCode":  151,
+    "versionName":  "1.4.8",
     "minSupportedVersionCode":  130,
     "forceUpdate":  false,
-    "releaseDate":  "2026-12-15",
-    "fileSizeBytes":  8583368,
-    "sha256":  "bad635ba5f92dc2d90a364777077bb3a5bb4baf7d3c0907b34d32a4df5e8d488",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
+    "releaseDate":  "2026-12-16",
+    "fileSizeBytes":  8680516,
+    "apkSize":  8680516,
+    "sha256":  "d43de4f6cb7875f7346f64d0121c69374f417b41d2020b5fe0658ac6d5058569",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
-                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.7/Zplayer-TV-v1.4.7.apk",
-                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.7/Zplayer-TV-v1.4.7.apk"
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
+                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.8/Zplayer-TV-v1.4.8.apk",
+                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.8/Zplayer-TV-v1.4.8.apk"
                      ],
-    "changelog":  "1. 全源播放流畅度回归 v1.4.5 黄金基线并叠加快起播优化：保留首块 64 KiB 流式即刻放行（零大块死等）、消除 2.0s+ 余量假刹车微顿与音频路由日志刷屏，恢复 Emby/CD2/WebDAV/SMB/NFS 稳定高吞吐拉流；\n2. 根治遥控器全页面焦点与丢焦难题：彻底清除本机/网盘页第二行源切换栏及筛选/排序横排的 focusGroup 焦点黑洞，焊死顶栏、源切换栏、筛排栏与网格第 0 行的确定性四向焦点链，设置中心全向浏览 0 丢焦；\n3. 重构在线升级清单多源并发竞速（自动取合法最高 versionCode，免疫 CDN 子域名 12 小时陈旧缓存）与下载镜像 4s/6s 短超时秒切故障转移；\n4. 修复 NFS READDIRPLUS 空属性漏目录（自动 GETATTR/LOOKUP 补查）、蓝光 19B 短包 ExtSS 头越界守卫、CD2 同源预鉴权与 Home 键退后台即时停流释放；\n5. 顶栏新增「⇄ 网盘/本地目录」与「⇄ Emby 影视库」双向直切入口，播放中首次呼出控制栏默认落焦【播放/暂停】。"
+    "changelog":  "1. 原生免扫码在线字幕搜索与热挂载：独立沉浸弹窗支持迅雷 Oracle 双轨并发、Emby 远程及多源竞速与 4K/原盘/时长精准评分，支持单片单槽落盘（\u003c=30片/16MiB配额）与跨次重看/退后台自动续挂；\n2. 防双字幕打架与文本/PGS 四档物理大跨度定位：全通道软字幕单轨互斥 + 硬字幕防误叠，文本与原盘 PGS 同步支持贴底黑边/画面底部/画面抬高/画面顶部四档落点、无台词实时虚线框预览与 92% 黑底遮盖；\n3. 全源统一静音倍速（0.75x~3.0x）与功放直通修复：封死倍速抢轨漏洞，支持 6 档静音倍速并恢复左右键对称渐进快进；修复 FORCE_AVR_PASSTHROUGH 声道上限（2-\u003e8）及 FFmpeg 抢占原生杜比硬解问题；\n4. OPPO UDP-205 风格紧凑步进面板与系统设置 2x2 Bento 重排：精简播放底栏与单行左右步进抽屉，系统设置升级为单屏无滚动对称布局，「+ 添加源」直通 Emby/Jellyfin 影视服务器；\n5. P0 稳定性与焦点加固：全仓 SafeFocusRequester 防崩、大列表四向边界防 ANR、后台局域网 Socket 异常兜底。"
 }
