@@ -1,18 +1,18 @@
 {
-  "versionCode": 149,
-  "versionName": "1.4.6",
-  "minSupportedVersionCode": 130,
-  "forceUpdate": false,
-  "releaseDate": "2026-12-14",
-  "fileSizeBytes": 8563648,
-  "sha256": "6b2cddd7ae76be5d6c08b376b998a227c183899b0e7bb046578a9bf9191e150b",
-  "downloadUrl": "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
-  "downloadUrls": [
-    "https://gcore.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
-    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
-    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@e56d8f8/apk/Zplayer-TV-v1.4.6.apk",
-    "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk",
-    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.6/Zplayer-TV-v1.4.6.apk"
-  ],
-  "changelog": "1. 新增杜恩 / OPPO 同款「实时动态视频码率 (Mbps)」显示：1.25 秒滑动窗口精准统计解码器真实视频流码率（支持单文件、蓝光原盘与杜比视界），HUD 展开 1 秒刷新、隐藏零开销；\n2. 深度修复多段蓝光原盘与 DIY 音轨：根治无声片头致正片无音轨与 209MB LOS 暴涨、跨段 PTS 负偏死锁、DIY 音轨零点时间戳卡死、首次冷启动 ISO 同步字校准异常，并修复外挂字幕提前约 1 秒的时间轴基准错位；\n3. 根治高码率 4K60 / 240Mbps 假刹车微顿与缓冲死锁：满仓 72% 前置直通放行、MID/HIGH 分块缓存升至 4096KB、2.5GB 内存档 80MiB、<=1.8GB 低内存档 48MiB，高频请求日志限流，PCM 模式 AC-3 优先 FFmpeg 软解并清零 HTTP 响应体泄漏与杜比 P5 冗余重建；\n4. 包含 v1.4.6 全部基础修复：32 位 Android 9 机顶盒冷启动闪退、网盘大卡网格与排序子菜单遥控器焦点加固及高亮对比度优化。"
+    "versionCode":  150,
+    "versionName":  "1.4.7",
+    "minSupportedVersionCode":  130,
+    "forceUpdate":  false,
+    "releaseDate":  "2026-12-15",
+    "fileSizeBytes":  8583368,
+    "sha256":  "bad635ba5f92dc2d90a364777077bb3a5bb4baf7d3c0907b34d32a4df5e8d488",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
+    "downloadUrls":  [
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@23d9ec1/apk/Zplayer-TV-v1.4.7.apk",
+                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.7/Zplayer-TV-v1.4.7.apk",
+                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.7/Zplayer-TV-v1.4.7.apk"
+                     ],
+    "changelog":  "1. 全源播放流畅度回归 v1.4.5 黄金基线并叠加快起播优化：保留首块 64 KiB 流式即刻放行（零大块死等）、消除 2.0s+ 余量假刹车微顿与音频路由日志刷屏，恢复 Emby/CD2/WebDAV/SMB/NFS 稳定高吞吐拉流；\n2. 根治遥控器全页面焦点与丢焦难题：彻底清除本机/网盘页第二行源切换栏及筛选/排序横排的 focusGroup 焦点黑洞，焊死顶栏、源切换栏、筛排栏与网格第 0 行的确定性四向焦点链，设置中心全向浏览 0 丢焦；\n3. 重构在线升级清单多源并发竞速（自动取合法最高 versionCode，免疫 CDN 子域名 12 小时陈旧缓存）与下载镜像 4s/6s 短超时秒切故障转移；\n4. 修复 NFS READDIRPLUS 空属性漏目录（自动 GETATTR/LOOKUP 补查）、蓝光 19B 短包 ExtSS 头越界守卫、CD2 同源预鉴权与 Home 键退后台即时停流释放；\n5. 顶栏新增「⇄ 网盘/本地目录」与「⇄ Emby 影视库」双向直切入口，播放中首次呼出控制栏默认落焦【播放/暂停】。"
 }
