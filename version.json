@@ -1,19 +1,19 @@
 {
-    "versionCode":  151,
-    "versionName":  "1.4.8",
-    "minSupportedVersionCode":  130,
-    "forceUpdate":  false,
-    "releaseDate":  "2026-12-16",
-    "fileSizeBytes":  8680516,
-    "apkSize":  8680516,
-    "sha256":  "d43de4f6cb7875f7346f64d0121c69374f417b41d2020b5fe0658ac6d5058569",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
-    "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d5af964/apk/Zplayer-TV-v1.4.8.apk",
-                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.8/Zplayer-TV-v1.4.8.apk",
-                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.8/Zplayer-TV-v1.4.8.apk"
-                     ],
-    "changelog":  "1. 原生免扫码在线字幕搜索与热挂载：独立沉浸弹窗支持迅雷 Oracle 双轨并发、Emby 远程及多源竞速与 4K/原盘/时长精准评分，支持单片单槽落盘（\u003c=30片/16MiB配额）与跨次重看/退后台自动续挂；\n2. 防双字幕打架与文本/PGS 四档物理大跨度定位：全通道软字幕单轨互斥 + 硬字幕防误叠，文本与原盘 PGS 同步支持贴底黑边/画面底部/画面抬高/画面顶部四档落点、无台词实时虚线框预览与 92% 黑底遮盖；\n3. 全源统一静音倍速（0.75x~3.0x）与功放直通修复：封死倍速抢轨漏洞，支持 6 档静音倍速并恢复左右键对称渐进快进；修复 FORCE_AVR_PASSTHROUGH 声道上限（2-\u003e8）及 FFmpeg 抢占原生杜比硬解问题；\n4. OPPO UDP-205 风格紧凑步进面板与系统设置 2x2 Bento 重排：精简播放底栏与单行左右步进抽屉，系统设置升级为单屏无滚动对称布局，「+ 添加源」直通 Emby/Jellyfin 影视服务器；\n5. P0 稳定性与焦点加固：全仓 SafeFocusRequester 防崩、大列表四向边界防 ANR、后台局域网 Socket 异常兜底。"
+    "versionCode": 152,
+    "versionName": "1.4.9",
+    "minSupportedVersionCode": 130,
+    "forceUpdate": false,
+    "releaseDate": "2026-12-17",
+    "fileSizeBytes": 9335688,
+    "apkSize": 9335688,
+    "sha256": "0e1556747ef705ffd56c9df06822f6f556a89ea6c5a286376783d61546415031",
+    "downloadUrl": "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
+    "downloadUrls": [
+        "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
+        "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
+        "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
+        "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.9/DoviHub-TV-v1.4.9.apk",
+        "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.9/DoviHub-TV-v1.4.9.apk"
+    ],
+    "changelog": "1. 品牌正式焕新为 DoviHub（多维极影），支持无损覆盖升级；\n2. 新增「智能最优」色彩兼容引擎与零卡顿硬件转 SDR，连续热切不退播；\n3. 新增 120Hz 高刷电视电影原帧无黑屏防抖匹配与 80G 蓝光原盘目录预缓存秒开；\n4. 新增国产超高清 AVS2/AVS3 与 8K 全机型兼容支持，优化极简播控栏与音频直通稳定性。"
 }
