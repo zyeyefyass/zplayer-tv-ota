@@ -1,19 +1,19 @@
 {
-    "versionCode": 152,
-    "versionName": "1.4.9",
+    "versionCode": 153,
+    "versionName": "1.5.0",
     "minSupportedVersionCode": 130,
     "forceUpdate": false,
-    "releaseDate": "2026-12-17",
-    "fileSizeBytes": 9335688,
-    "apkSize": 9335688,
-    "sha256": "0e1556747ef705ffd56c9df06822f6f556a89ea6c5a286376783d61546415031",
-    "downloadUrl": "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
+    "releaseDate": "2026-12-19",
+    "fileSizeBytes": 9363020,
+    "apkSize": 9363020,
+    "sha256": "f09520c73e74839275515c7c59f426860c98ac6e63362636a0beb0a1efa278dc",
+    "downloadUrl": "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
     "downloadUrls": [
-        "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
-        "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
-        "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@9e7f633/apk/DoviHub-TV-v1.4.9.apk",
-        "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.9/DoviHub-TV-v1.4.9.apk",
-        "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.4.9/DoviHub-TV-v1.4.9.apk"
+        "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
+        "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
+        "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
+        "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.0/DoviHub-TV-v1.5.0.apk",
+        "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.0/DoviHub-TV-v1.5.0.apk"
     ],
-    "changelog": "1. 品牌正式焕新为 DoviHub（多维极影），支持无损覆盖升级；\n2. 新增「智能最优」色彩兼容引擎与零卡顿硬件转 SDR，连续热切不退播；\n3. 新增 120Hz 高刷电视电影原帧无黑屏防抖匹配与 80G 蓝光原盘目录预缓存秒开；\n4. 新增国产超高清 AVS2/AVS3 与 8K 全机型兼容支持，优化极简播控栏与音频直通稳定性。"
+    "changelog": "1. 修复携带杜比视界附加数据的 UHD MKV（如《倩女幽魂》三部曲等）报错 4003 无法播放问题，加固多轨大体积 MKV 异常定位与防死循环保护；\n2. 修复海信 Android 9 等机型「强制功放源码」被软解拦截导致全景声不点亮问题，恢复选项文案为「强制功放源码」，并补齐 HDMI/eARC 热插拔能力同步与 1000ms 防抖；\n3. 实现蓝光原盘热切音轨不断流与零画面跳动，扩容 32 位中低内存电视 PCM 缓冲至 900~1000ms，优化热路径 GC 并修复 OkHttp 连接泄漏与 `/dev/null` 缓存路径异常；\n4. 优化瑞昱（芝杜 Z10 Pro）HDR Vivid 兼容与高通 P5 色彩 / 强制 SDR 暗部表现，加固非杜比屏安全剥离与切集 Surface 保护；\n5. 修复飞牛影视四分类空库缓存锁死、多段 BDMV 主正片选片评分与跨段 Seek，新增声音输出 350ms 防抖及设置页「开端默认偏好」；\n6. 升级 8K 大屏高清应用图标，修复信号链路透视 HUD 顶部遮挡，补齐 AVS3 10-bit HLG 色彩标签识别。"
 }
