@@ -1,19 +1,19 @@
 {
-    "versionCode": 153,
-    "versionName": "1.5.0",
-    "minSupportedVersionCode": 130,
-    "forceUpdate": false,
-    "releaseDate": "2026-12-19",
-    "fileSizeBytes": 9363020,
-    "apkSize": 9363020,
-    "sha256": "f09520c73e74839275515c7c59f426860c98ac6e63362636a0beb0a1efa278dc",
-    "downloadUrl": "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
-    "downloadUrls": [
-        "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
-        "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
-        "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@07a530d/apk/DoviHub-TV-v1.5.0.apk",
-        "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.0/DoviHub-TV-v1.5.0.apk",
-        "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.0/DoviHub-TV-v1.5.0.apk"
-    ],
-    "changelog": "1. 修复携带杜比视界附加数据的 UHD MKV（如《倩女幽魂》三部曲等）报错 4003 无法播放问题，加固多轨大体积 MKV 异常定位与防死循环保护；\n2. 修复海信 Android 9 等机型「强制功放源码」被软解拦截导致全景声不点亮问题，恢复选项文案为「强制功放源码」，并补齐 HDMI/eARC 热插拔能力同步与 1000ms 防抖；\n3. 实现蓝光原盘热切音轨不断流与零画面跳动，扩容 32 位中低内存电视 PCM 缓冲至 900~1000ms，优化热路径 GC 并修复 OkHttp 连接泄漏与 `/dev/null` 缓存路径异常；\n4. 优化瑞昱（芝杜 Z10 Pro）HDR Vivid 兼容与高通 P5 色彩 / 强制 SDR 暗部表现，加固非杜比屏安全剥离与切集 Surface 保护；\n5. 修复飞牛影视四分类空库缓存锁死、多段 BDMV 主正片选片评分与跨段 Seek，新增声音输出 350ms 防抖及设置页「开端默认偏好」；\n6. 升级 8K 大屏高清应用图标，修复信号链路透视 HUD 顶部遮挡，补齐 AVS3 10-bit HLG 色彩标签识别。"
+    "versionCode":  154,
+    "versionName":  "1.5.1",
+    "minSupportedVersionCode":  130,
+    "forceUpdate":  false,
+    "releaseDate":  "2026-12-20",
+    "fileSizeBytes":  9377848,
+    "apkSize":  9377848,
+    "sha256":  "274ad20dd618c447cb55f2b9b7f055e86509c4479381fefefb4f21caa1691ddc",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
+    "downloadUrls":  [
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
+                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.1/DoviHub-TV-v1.5.1.apk",
+                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.1/DoviHub-TV-v1.5.1.apk"
+                     ],
+    "changelog":  "1. 修复 TrueHD (IEC61937 HBR) 高频大数组分配导致的内存飙升与 OOM，优化中低堆上限机型缓存档位与音频时间戳稳定性（TCL 实测播放堆峰下降 68%）；\n2. 修复 8K HEVC 硬解误拉黑与软解死循环、MKV 越界误判卡顿、1080i AVC TS 看门狗无限重建与 GL 掉帧队列崩溃；\n3. 彻底封堵 403 与并发 Seek 取消时的 OkHttp 连接泄漏，修复 Android 9 MediaSession 大图 Parcel 崩溃；\n4. 完善飞牛影视（fnOS）覆盖升级绑定兼容、请求签名、鉴权失效自动自愈与媒体库协议对齐；\n5. 将「画面通透」重构为「SDR 增强」（原画直出 / 提亮锐化 / HDR 重建，同管线热切换零重建并防闪现），优化文件浏览器顶部去重、焦点直达与 WebDAV 防风控延迟；\n6. 升级局域网诊断导出为带一键复制/下载按钮的网页预览，并新增无直通能力时的功放源码提示。"
 }
