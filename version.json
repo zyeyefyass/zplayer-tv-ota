@@ -1,19 +1,20 @@
 {
-    "versionCode":  154,
-    "versionName":  "1.5.1",
+    "versionCode":  157,
+    "versionName":  "1.5.2",
     "minSupportedVersionCode":  130,
     "forceUpdate":  false,
-    "releaseDate":  "2026-12-20",
-    "fileSizeBytes":  9377848,
-    "apkSize":  9377848,
-    "sha256":  "274ad20dd618c447cb55f2b9b7f055e86509c4479381fefefb4f21caa1691ddc",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
+    "releaseDate":  "2026-12-21",
+    "fileSizeBytes":  9389712,
+    "apkSize":  9389712,
+    "md5":  "aa385dcc27644ef0f8991ac8005f3645",
+    "sha256":  "0b475449db0b97895d3d5e0405862b4c95658d5aae9a73b40a9ee27663095d59",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@d121eb0/apk/DoviHub-TV-v1.5.1.apk",
-                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.1/DoviHub-TV-v1.5.1.apk",
-                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.1/DoviHub-TV-v1.5.1.apk"
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
+                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.2/DoviHub-TV-v1.5.2.apk",
+                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.2/DoviHub-TV-v1.5.2.apk"
                      ],
-    "changelog":  "1. 修复 TrueHD (IEC61937 HBR) 高频大数组分配导致的内存飙升与 OOM，优化中低堆上限机型缓存档位与音频时间戳稳定性（TCL 实测播放堆峰下降 68%）；\n2. 修复 8K HEVC 硬解误拉黑与软解死循环、MKV 越界误判卡顿、1080i AVC TS 看门狗无限重建与 GL 掉帧队列崩溃；\n3. 彻底封堵 403 与并发 Seek 取消时的 OkHttp 连接泄漏，修复 Android 9 MediaSession 大图 Parcel 崩溃；\n4. 完善飞牛影视（fnOS）覆盖升级绑定兼容、请求签名、鉴权失效自动自愈与媒体库协议对齐；\n5. 将「画面通透」重构为「SDR 增强」（原画直出 / 提亮锐化 / HDR 重建，同管线热切换零重建并防闪现），优化文件浏览器顶部去重、焦点直达与 WebDAV 防风控延迟；\n6. 升级局域网诊断导出为带一键复制/下载按钮的网页预览，并新增无直通能力时的功放源码提示。"
+    "changelog":  "1. 播放页信息面板（信号链路透视 HUD）支持独立返回键关闭：操控栏自动隐藏后按返回键优先收起信息面板，不再直接退出播放，并为选项二级弹窗补齐返回拦截；\n2. 修复 RK3588 等支持原生 TrueHD / DTS-HD 机型被误劫持导致卡死与全景声标识问题，补齐强制源码直通卡死兜底与音轨 7.1/5.1 标签准确显示；\n3. 修复飞牛影视（fnOS）登录兼容（补齐 Trim-Host 与受控 v2→v1 回退、错误精准分类）及局域网配网裸 IP 默认补 5666 端口，支持含特殊字符密码原样透传；\n4. 优化 SDR 增强 0ms 热切换体验（修复特定机型切换误触发重建），改善低内存机型杜比视界与蓝光原盘播控稳定性，封堵 HTTP 随机流连接泄漏与重复重开；\n5. 优化遥控器二级弹窗选项确认、字幕上下位移微调与无跳转索引视频防归零提示，精简媒体源添加与连接动线。"
 }
