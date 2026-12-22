@@ -1,20 +1,20 @@
 {
-    "versionCode":  157,
-    "versionName":  "1.5.2",
+    "versionCode":  159,
+    "versionName":  "1.5.3",
     "minSupportedVersionCode":  130,
     "forceUpdate":  false,
-    "releaseDate":  "2026-12-21",
-    "fileSizeBytes":  9389712,
-    "apkSize":  9389712,
-    "md5":  "aa385dcc27644ef0f8991ac8005f3645",
-    "sha256":  "0b475449db0b97895d3d5e0405862b4c95658d5aae9a73b40a9ee27663095d59",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
+    "releaseDate":  "2026-12-22",
+    "fileSizeBytes":  10132926,
+    "apkSize":  10132926,
+    "md5":  "485a862fc14ed8f9255b80c181f20e2f",
+    "sha256":  "8f2772e50bdd8a964a1357d85e1a958b15ba7d8446c053f180d19adb8afac066",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@3f39a19/apk/DoviHub-TV-v1.5.2.apk",
-                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.2/DoviHub-TV-v1.5.2.apk",
-                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.2/DoviHub-TV-v1.5.2.apk"
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.3/DoviHub-TV-v1.5.3.apk",
+                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.3/DoviHub-TV-v1.5.3.apk"
                      ],
-    "changelog":  "1. 播放页信息面板（信号链路透视 HUD）支持独立返回键关闭：操控栏自动隐藏后按返回键优先收起信息面板，不再直接退出播放，并为选项二级弹窗补齐返回拦截；\n2. 修复 RK3588 等支持原生 TrueHD / DTS-HD 机型被误劫持导致卡死与全景声标识问题，补齐强制源码直通卡死兜底与音轨 7.1/5.1 标签准确显示；\n3. 修复飞牛影视（fnOS）登录兼容（补齐 Trim-Host 与受控 v2→v1 回退、错误精准分类）及局域网配网裸 IP 默认补 5666 端口，支持含特殊字符密码原样透传；\n4. 优化 SDR 增强 0ms 热切换体验（修复特定机型切换误触发重建），改善低内存机型杜比视界与蓝光原盘播控稳定性，封堵 HTTP 随机流连接泄漏与重复重开；\n5. 优化遥控器二级弹窗选项确认、字幕上下位移微调与无跳转索引视频防归零提示，精简媒体源添加与连接动线。"
+    "changelog":  "1. 全新「黑曜石悬浮坞」5 栏影院界面（放映厅 / 片源 / 足迹 / 搜索 / 设置），统一深炭黑暗室琥珀金视觉、3D 主题标识与左侧硬件体检铭牌，并优化 10ft 遥控器上下左右焦点动线；\n2. 全协议统一「片源」卡片墙与「＋」快捷添加菜单，支持 Emby / Jellyfin / 飞牛影视「遥控器直填 + 手机扫码代填」双通道极简接入、全站一键切站及空库引导，并支持目录/影片收藏与防乱刮；\n3. 三档 0ms 无感 SDR 画质增强（原画直出 / 提亮锐化 / 电影层次），优化高光保护与对比层次，补齐 HDR10 能力自动探测与 15 秒安全确认防呆，适配无剧照紧凑选集与片尾连播浮标；\n4. 修复 iPhone 微信/Safari 手机传包升级页无法选择 APK 的问题（增加引导跳 Safari 与文件选择兼容），保持官方签名安全校验；\n5. 修复 115/CD2 切集与拖动 Seek 连接泄漏隐患，优化飞牛影视短时重复拉取防抖，整体播放流畅度与稳定性进一步提升。"
 }
