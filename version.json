@@ -8,11 +8,11 @@
     "apkSize":  10132926,
     "md5":  "485a862fc14ed8f9255b80c181f20e2f",
     "sha256":  "8f2772e50bdd8a964a1357d85e1a958b15ba7d8446c053f180d19adb8afac066",
-    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
+    "downloadUrl":  "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@6893fac/apk/DoviHub-TV-v1.5.3.apk",
     "downloadUrls":  [
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@80e6cad/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@6893fac/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@6893fac/apk/DoviHub-TV-v1.5.3.apk",
+                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@6893fac/apk/DoviHub-TV-v1.5.3.apk",
                          "https://gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.3/DoviHub-TV-v1.5.3.apk",
                          "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.3/DoviHub-TV-v1.5.3.apk"
                      ],
