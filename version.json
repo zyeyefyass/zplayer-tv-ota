@@ -1,24 +1,24 @@
 {
-    "versionCode":  179,
-    "versionName":  "1.5.6",
-    "minSupportedVersionCode":  130,
-    "forceUpdate":  false,
-    "releaseDate":  "2026-12-27",
-    "fileSizeBytes":  10459902,
-    "apkSize":  10459902,
-    "md5":  "a24bb5a3c3589616c9a42b6721068ec3",
-    "sha256":  "f6b02339db0334b53534557f5ec19551e959040f04a2cd26d6a11db50d697b39",
-    "downloadUrl":  "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-    "downloadUrls":  [
-                         "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-                         "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-                         "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-                         "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-                         "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.6.apk",
-                         "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.6.apk",
-                         "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.6.apk",
-                         "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk",
-                         "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.6/DoviHub-TV-v1.5.6.apk"
-                     ],
-    "changelog":  "1. 飞牛与 Emby 双服体验升级：根治跨服务器切换时的界面串台与状态残留，新增轻量磁盘快照实现切服秒出视图；精简飞牛标准单流探测并统一客户端请求头与 302 复用，结合断链防重连熔断显著降低网盘风控触发；补充飞牛拆包流 DTS-HD MA / TrueHD 音轨细分与语种标签。\n2. 音画兼容与流畅度大幅提升：修复老式纯 SDR 显示与部分电视/盒子强制 HDR 转 SDR 帧率锁定及卡顿问题（新增单 Pass 零中间 FBO 直绘与通用零 GL 硬件直出路径）；优化电视盒直连功放场景 TrueHD / DTS-HD 次世代源码直通建轨、HDMI ARC 自动模式 5.1 声道识别与 DTS-HD 欠载防断音；放宽音轨同步负向提前上限至 -3000ms 适配港片及 DIY 音轨。\n3. 蓝光原盘与网盘高码率缓冲专项：加固 BDAV 192B 流头锁相与异常复位机制（杜绝中途 Seek 漂移与首播索引错误），修复残缺 BDMV 目录无索引不可拖动及海量 MPLS 目录内存开销过大问题；基于设备内存与堆上限动态分档，强化 4K 高码率流及 90G+ 单流直链的断流续传与顺序预读稳定性。\n4. 手机扫码 Web 伴侣与遥控交互优化：新增轻量级局域网手机扫码伴侣（支持扫码快捷录入片源、手机搜片推播、外挂字幕直传挂载与播放中音轨/字幕微调）；完善设置页、海报墙与足迹页顶部导航栏焦点闭环与色彩连切防抖。"
+  "versionCode": 190,
+  "versionName": "1.5.7",
+  "minSupportedVersionCode": 130,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-28",
+  "fileSizeBytes": 10521226,
+  "apkSize": 10521226,
+  "md5": "9a9df0583e0c0d295f0930d9cfc21ea3",
+  "sha256": "22b7bc5d4b462f8b40016c497a880c7fdb67696b2a24736fb202162d7c0df37d",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+  "downloadUrls": [
+    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.7.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.7.apk",
+    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.7.apk",
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.7/DoviHub-TV-v1.5.7.apk"
+  ],
+  "changelog": "1. 次世代音频源码直通与回退稳定性大幅增强：新增按音频输出拓扑记忆已验证直通通道，消除部分电视盒原盘起播前 3–5 秒反复重建卡顿；为「功放强制源码直通」补充建轨前能力预检与异常自动降级（原盘回退核心音轨直通，非原盘仅排除失败编码并保留其余格式直通），彻底避免普通 ARC 电视陷入重启死循环；加固多声道切音轨洁净重建与手动字幕锁定。\n2. 原生双层杜比视界（实验开关）完善：仅在具备双层硬解能力的设备上显示，优化原盘双层封装、多片段首帧与 Seek 边界容错，异常自动平滑回落至兼容杜比模式；设置页与信息面板文案全面白话化并支持双行完整展示，不再截断。\n3. 蓝光原盘兼容性与流畅度提升：修复独立 E-AC-3（0x84）音轨在 Seek / 重建后误判静音问题，并拦截纯依赖扩展子流引起的 128MB 缓冲死锁；加固 0x81 / 0x84 AC-3 与 E-AC-3 畸形帧头预校验防 3001 闪断；优化 2GB 内存机型高码率原盘 1004 缓冲逃生与多片段切段隔离。\n4. 遥控器交互与界面细节打磨：完整修复收藏夹弹窗、足迹页与海报墙筛选焦点闭环，支持方向键直达移除按钮及长按/菜单键快捷管理；修复足迹页顶栏与添加 SMB 弹窗探测共享标签遥控器导航。"
 }
