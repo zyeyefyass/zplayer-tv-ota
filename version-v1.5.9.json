@@ -1,0 +1,24 @@
+{
+  "versionCode": 196,
+  "versionName": "1.5.9",
+  "minSupportedVersionCode": 130,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-31",
+  "fileSizeBytes": 10650230,
+  "apkSize": 10650230,
+  "md5": "800491333f937ffe940970af3b15c3f8",
+  "sha256": "a2f19e210e4c032ceaa536da70e896d2da57eb8f61ed66a6e15ba5b341fc137f",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+  "downloadUrls": [
+    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk"
+  ],
+  "changelog": "1. 局域网 WebDAV/CD2 切轨超时收敛、同源流收尾协调与退出播放 LOS 缓冲快速释放。\n2. 局域网独立海报墙：NFO/MetaHub/Bangumi/BYOK TMDB 四级刮削、BDMV/ISO 整包收敛与碎片跳过、WebDAV 单并发退避及内存分档播前清图。\n3. Web 伴侣 Phase 2：手机端脱敏源管理/增删、局域网受限浏览与直链一键推播、刮削任务启停与进度轮询。"
+}

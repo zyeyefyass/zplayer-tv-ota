@@ -1,24 +1,24 @@
 {
-  "versionCode": 195,
-  "versionName": "1.5.8",
+  "versionCode": 196,
+  "versionName": "1.5.9",
   "minSupportedVersionCode": 130,
   "forceUpdate": false,
-  "releaseDate": "2026-12-30",
-  "fileSizeBytes": 10557578,
-  "apkSize": 10557578,
-  "md5": "d7f3c56c621951ea4977ec104b3c717d",
-  "sha256": "63006d49cc801c07b5399728635fae8eebdb4dfc2ed16a6bb398527f33561565",
-  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
+  "releaseDate": "2026-12-31",
+  "fileSizeBytes": 10650230,
+  "apkSize": 10650230,
+  "md5": "800491333f937ffe940970af3b15c3f8",
+  "sha256": "a2f19e210e4c032ceaa536da70e896d2da57eb8f61ed66a6e15ba5b341fc137f",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
   "downloadUrls": [
-    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
-    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
-    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
-    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
-    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.8.apk",
-    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.8.apk",
-    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.8.apk",
-    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk",
-    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.8/DoviHub-TV-v1.5.8.apk"
+    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.5.9.apk",
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.5.9/DoviHub-TV-v1.5.9.apk"
   ],
-  "changelog": "1. 切音轨与内存稳定性增强：切音轨增加幂等短路防重复重建，重建时复用头部缓存减少冗余建连；重建后立即归还闲置内存分段，并优化 PGS 位图防滞留（非偏移态跳过入环、重建/复位清理陈旧位图引用）；主动取消的 Seek 建连降噪为 HttpSeekOpenCanceled，避免误清 302 直链缓存。\n2. 原盘字幕与预读抗抖动优化：蓝光 TS/BDAV PGS 字幕迁至渲染侧按需解码，降低多特效字幕轨提取期开销；补齐预热管理器播放态硬锁并修复退出时 OkHttp 跨线程关闭泄漏；收敛 32 位 MID 设备预读与低吞吐再缓冲策略及 HBR 起播预热宽限，收敛本地回环超时重试。\n3. 播放内核与源码直通修复：修复原生 HBR 误判再缓冲欠载及冷启动空 EDID 杜比门禁误锁；增加健康重建/切段后的 HBR 帧率宽限，修复 P5 GL 看门狗计时起点与 Extractor 世代隔离；补齐强制源码直通 DTS/DTS-HD 探测、VC-1 读取零拷贝及 64 位 MID 远程蓝光弹性缓冲。\n4. 手机遥控器与界面交互升级：新增 Web 伴侣（Phase 1）局域网扫码控制、全能搜索（含演职人员）与字幕上传加固；修复即将连播弹窗遥控器焦点、HUD 文案换行及设置项显隐逻辑。"
+  "changelog": "1. 局域网 WebDAV/CD2 切轨超时收敛、同源流收尾协调与退出播放 LOS 缓冲快速释放。\n2. 局域网独立海报墙：NFO/MetaHub/Bangumi/BYOK TMDB 四级刮削、BDMV/ISO 整包收敛与碎片跳过、WebDAV 单并发退避及内存分档播前清图。\n3. Web 伴侣 Phase 2：手机端脱敏源管理/增删、局域网受限浏览与直链一键推播、刮削任务启停与进度轮询。"
 }
