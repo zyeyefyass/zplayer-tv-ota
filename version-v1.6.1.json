@@ -1,0 +1,24 @@
+{
+  "versionCode": 198,
+  "versionName": "1.6.1",
+  "minSupportedVersionCode": 130,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-31",
+  "fileSizeBytes": 10629522,
+  "apkSize": 10629522,
+  "md5": "0de10bdfdf9508a7058ab3f64fe0b398",
+  "sha256": "0f2bf93c0caf13dcbdb649cdfa393fd7ebd57f92666fb386e590f0a474346502",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+  "downloadUrls": [
+    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.1.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.1.apk",
+    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.1.apk",
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.1/DoviHub-TV-v1.6.1.apk"
+  ],
+  "changelog": "1. 修复 Android 9 (API 28) 部分机型冷启动正则兼容性闪退问题，并补齐本地配置与播放历史 DataStore 损坏自愈及读取异常兜底。\n2. 加固二维码渲染（标准静区与批量像素写入、显式失败提示）、伴侣浮层自动拉起与网卡检测诊断日志，优化小屏/大字模式下扫码尺寸保护。\n3. 新增 OLED 暂停防烧屏保护（暂停超 5 分钟自动放行系统屏保，恢复播放或按键互动即刻恢复常亮）。\n4. 新增纯观影态遥控器长按确认键临时 2.0x 倍速播放（松手瞬回原速）。\n5. 伴侣 Web 服务安全加固（CSRF/CSP 防护）并支持一键复制脱敏诊断摘要 JSON；升级纯本地中日韩与双语片名清洗及字幕匹配精度。"
+}
