@@ -1,0 +1,24 @@
+{
+  "versionCode": 197,
+  "versionName": "1.6.0",
+  "minSupportedVersionCode": 130,
+  "forceUpdate": false,
+  "releaseDate": "2026-12-31",
+  "fileSizeBytes": 10610194,
+  "apkSize": 10610194,
+  "md5": "07f294ecc2d2a0c490ca30fefe106db3",
+  "sha256": "0f6dae642e1101e57a832de3727b63c4cc0906e4f832f8e98b38842008a98b78",
+  "downloadUrl": "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+  "downloadUrls": [
+    "https://gh-proxy.org/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+    "https://edgeone.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+    "https://cdn.gh-proxy.com/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+    "https://wget.la/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+    "https://testingcf.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.0.apk",
+    "https://fastly.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.0.apk",
+    "https://cdn.jsdelivr.net/gh/zyeyefyass/zplayer-tv-ota@main/apk/DoviHub-TV-v1.6.0.apk",
+    "https://ghproxy.net/https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk",
+    "https://github.com/zyeyefyass/zplayer-tv-ota/releases/download/v1.6.0/DoviHub-TV-v1.6.0.apk"
+  ],
+  "changelog": "1. 专业信号链与蓝光进阶：EDID 诊断、杜比视界 RPU L5 字幕避让、音画同步微调及蓝光原盘 MPLS 选片器。\n2. 字幕与追剧体验升级：在线外挂字幕搜索与双语字幕、PGS 亮度/垂直位置微调、智能跳过片头片尾及 .strm 原生直链解析。\n3. 跨设备同步与海报墙聚合：支持 WebDAV/Trakt/Simkl 进度同步抽象与合集/分季/演职人员聚合；移除全端在线联网刮削，仅保留纯本地 .nfo/海报与 Emby 元数据。"
+}
